@@ -104,9 +104,9 @@ You will notice that you now have an additional music service to choose from.
 
 - Test if the affected radio station is playable via the usual search and browse function.
   
-  - If via search/browse the playback was **successful**, then repalce the affected station from your alarm with a station from a <a href="https://support.sonos.com/services">official service</a>.
+  - If via search/browse the playback was **successful**, then repalce the affected station from your alarm with a station from an <a href="https://support.sonos.com/services">official service</a>.
     
-    - If the alarm works with a station from an <a href="https://support.sonos.com/services">official service</a>, Retry by adjusting the alarm with the desired station.
+    - If the alarm works with a station from an <a href="https://support.sonos.com/services">official service</a>, retry by adjusting the alarm with the desired station.
     
     - If the alarm still fails, then you are expering an issue that is not based on the BBC Sounds (Community Edition). In this case get in touch with the <a href="https://en.community.sonos.com/search?q=alarm%20chime">Sonos Community</a> in order to get help.
   
@@ -118,7 +118,7 @@ You will notice that you now have an additional music service to choose from.
 
 #### I am located in the UK. Do I get any benefits from using BBC Sounds (Community Edition)?
 
-- The official <a href="(https://support.sonos.com/services/bbc-sounds">BBC Sounds</a> integration offers significantly more content and also transmits more information to the Sonos controller about the current program/tracks. Use your advantage and use the official BBC Sounds integration to fully utilize the offering.
+- The official <a href="https://support.sonos.com/services/bbc-sounds">BBC Sounds</a> integration offers significantly more content and also transmits more information to the Sonos controller about the current program/tracks. Use your advantage and use the official BBC Sounds integration to fully utilize the offering.
 
 #### Does BBC Sounds (Community Edition) work with voice services like Amazon Alexa, Google Assistant or Sonos Voice?
 
