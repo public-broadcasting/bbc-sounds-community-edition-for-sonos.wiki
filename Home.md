@@ -1,6 +1,6 @@
 # BBC Sounds (Community Edition) for Sonos
 
-In December 2021 [BBC Sounds](https://support.sonos.com/services/bbc-sounds) launched in the [Sonos app]((https://www.sonos.com/controller-app)). Listeners with Sonos speakers in the UK are able to enjoy BBC radio, music mixes and podcasts, using the Sonos app.
+In December 2021 <a href="https://support.sonos.com/services/bbc-sounds">BBC Sounds</a> launched in the <a href="https://www.sonos.com/controller-app">Sonos app</a>. Listeners with Sonos speakers in the UK are able to enjoy BBC radio, music mixes and podcasts, using the Sonos app.
 
 Listerners outside the UK have to fall back on the <a href="https://support.sonos.com/services/radio-by-tunein">TuneIn</a>  integration or <a href="https://www.sonos.com/sonos-radio">Sonos Radio</a>, which relys on TuneIn. The <a href="https://www.bbc.co.uk/sounds/help/questions/recent-changes-to-bbc-sounds/shoutcast-closure">BBC streams</a> available on TuneIn occasionally <a herf="https://www.bbc.co.uk/sounds/help/questions/recent-changes-to-bbc-sounds/shoutcast-closure">play an announcement indicating that</a> the streams are outdated and <a href="https://www.bbc.co.uk/sounds/help/questions/recent-changes-to-bbc-sounds/shoutcast-closure">will stop working in mid-2023</a>. There is no way to have the streams updated to get rid of the message.
 
@@ -28,7 +28,6 @@ Besides the alternative of downloading the BBC sounds app for <a href="https://a
 
 <img src="https://raw.githubusercontent.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/main/img/about_my_system.jpg" alt="About My System" width="236" height="483">
 
-
 In this example the IP Address of the speaker is `192.168.0.156`. For the following steps, replace the IP Address shown here with the IP Address shown in the app.
 
 2.) Open the custom service descriptor page by opening the web address below with a web browser of your choice:
@@ -37,7 +36,7 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 
 3.) Fill out all fields as shown below:
 
-**Tip:** For a better view download the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/blob/main/customsd_setup.html">HMTL file</a>.
+**Tip:** For a better view download the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/blob/main/customsd_setup.html">HTML file</a>.
 
 &nbsp;&nbsp; 3.1 SID: Enter `255`<br>
 &nbsp;&nbsp; ℹ️ If you already have a CustomSD, then switch to one of 240-253.<br>
@@ -81,41 +80,78 @@ You will notice that you now have an additional music service to choose from.
 
 ---
 
+## Troubleshooting
+
+##### When I select BBC Sounds (Community Edition) I get the error message "Unable to Browse".
+
+- The management of stream URLs and the API behind it is subject to constant changes that require adjustments. Certain changes require a re-run of the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">setup</a> via the [custom service descriptor page (CustomSD)](https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD) with manual increment of the version number. While this happens automatically in the background for common music services, custom services require manual adjustments.
+  
+  Please run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">installation</a> again and make sure that the version in step 3.6a/3.7b matches the release number.
+
+<img title="" src="https://raw.githubusercontent.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/main/img/release_number.jpg" alt="Release Number">
+
+##### I have a station from BBC Sounds (Community Edition) saved in my favorites that suddenly won't play anymore.
+
+- Test if the affected radio station is playable via the usual search and browse function.
+  
+  - If via search/browse the playback was **successful**, then delete the affected station from your favorites and add it again.
+  
+  - If via search/browse the playback was **<u>not</u>** **successful**, please report it through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>. 
+
+##### I have a station from BBC Sounds (Community Edition) set up as an alarm and recently I have been woken up only with a chime instead of music.
+
+- Test if the affected radio station is playable via the usual search and browse function.
+  
+  - If via search/browse the playback was **successful**, then repalce the affected station from your alarm with a station from a <a href="https://support.sonos.com/services">official service</a>.
+    
+    - If the alarm works with a station from an <a href="https://support.sonos.com/services">official service</a>, Retry by adjusting the alarm with the desired station.
+    
+    - If the alarm still fails, then you are expering an issue that is not based on the BBC Sounds (Community Edition). In this case get in touch with the <a href="https://en.community.sonos.com/search?q=alarm%20chime">Sonos Community</a> in order to get help.
+  
+  - If via search/browse the playback was **<u>not</u>** **successful**, please report it through this [link](https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new).
+
+---
+
 ## Frequently Asked Questions
 
-**I am located in the UK. Do I get any benefits from using BBC Sounds (Community Edition)?**
+##### I am located in the UK. Do I get any benefits from using BBC Sounds (Community Edition)?
 
-- The official <a href="(https://support.sonos.com/services/bbc-sounds">BBC Sounds</a> integration offers significantly more content and also transmits more information to the Sonos controller about the current program or currently playing tracks. Use your advantage and use the official BBC Sounds integration to fully utilize the offering.
+- The official <a href="(https://support.sonos.com/services/bbc-sounds">BBC Sounds</a> integration offers significantly more content and also transmits more information to the Sonos controller about the current program/tracks. Use your advantage and use the official BBC Sounds integration to fully utilize the offering.
 
-**Does BBC Sounds (Community Edition) work with voice services like Amazon Alexa, Google Assistant or Sonos Voice?**
+##### Does BBC Sounds (Community Edition) work with voice services like Amazon Alexa, Google Assistant or Sonos Voice?
 
 - BBC Sounds (Community Edition) has no association with Sonos, so it must be integrated through the <a href="https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD">custom service descriptor page (CustomSD)</a>. This makes the integration self-contained and does not use any cloud-based services from Sonos. As there is no partnership, features like Voice Services cannot be integrated.
   
   The development of an Amazon Skills or Google Action is not planned.
 
-**The BBC provides MPEG DASH streams. Can these also be added to BBC Sounds (Community Edition)?**
+##### The BBC provides MPEG DASH streams. Can these also be added to BBC Sounds (Community Edition)?
 
 - This option has already been explored, but it was not possible to get it running on Sonos.
 
-**There are several radio stations missing in BBC Sounds (Community Edition). Can the missing ones be added?**
+##### There are several radio stations missing in BBC Sounds (Community Edition). Can the missing ones be added?
 
-- BBC Sounds (Community Edition) covers all BBC radio stations that belong to the BBC World Service. The missing radio stations are not available outside the UK.
-
+- BBC Sounds (Community Edition) covers all BBC radio stations which are intended for accessibility outside the UK.. The missing radio stations are not available outside the UK.
+  
   To test whether there is an error, you can visit the following page and select the desired radio station: https://www.bbc.co.uk/sounds/stations
-
+  
   If you see the banner "*This content is not available in your location."* and you are outside the UK, everything is as expected. If not, please report the error through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>.
 
-**Can you assign a service logo to the BBC Sounds (Community Edition) integration?**
+##### Can you assign a service logo to the BBC Sounds (Community Edition) integration?
 
 - This option is not available for custom integrations.
 
-**I have found a bug or there is a problem with BBC Sounds (Community Edition), who do I contact?**
+##### I have found a bug or there is a problem with BBC Sounds (Community Edition), who do I contact?
 
 - If you have found an error, please report it through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>. Please **do not** contact the BBC and/or Sonos support. They will not be able to help you in any case.
+
+##### How do I delete BBC Sounds (Community Edition) from my Sonos?
+
+- Run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">installation</a> again with the difference that you leave <u>all</u> fields blank. If you have previously customized the SID (Step 1), you must do so before submitting the blank form.
+  
+  Stations that were previously saved in the Sonos Favorites/Alarms must be removed manually. This does not happen automatically.
 
 ---
 
 This project is not affiliated with the <a href="https://www.bbc.co.uk/sounds">BBC Sounds</a> or <a href="https://www.sonos.com/">Sonos</a>.
 
 All mentioned trademarks are the property of their respective owners.
-
