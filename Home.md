@@ -148,9 +148,11 @@ You will notice that you now have an additional music service to choose from.
 
 #### How do I delete BBC Sounds (Community Edition) from my Sonos?
 
-- Run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">installation</a> again with the difference that you leave <u>all</u> fields blank. If you have previously customized the SID (Step 1), you must do so before submitting the blank form.
-  
-  Stations that were previously saved in the Sonos Favorites/Alarms must be removed manually. This does not happen automatically.
+- First, remove the BBC Sounds (Community Edition) as you would do with any regular music service. Use this <a href="https://support.sonos.com/article/remove-a-music-service-account-from-sonos">Article</a> for assistance. 
+
+- Second, run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">installation</a> procedure again with the difference that you leave <u>all</u> fields blank. If you have previously customized the SID (Step 1), you must do so before submitting the blank form.
+
+- Optional: Stations that were previously saved in the Sonos Favorites/Alarms must be removed manually. This does not happen automatically.
 
 ---
 
