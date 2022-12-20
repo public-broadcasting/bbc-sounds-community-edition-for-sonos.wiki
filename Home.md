@@ -84,7 +84,7 @@ You will notice that you now have an additional music service to choose from.
 
 ## Troubleshooting
 
-##### When I select BBC Sounds (Community Edition) I get the error message "Unable to Browse".
+#### When I select BBC Sounds (Community Edition) I get the error message "Unable to Browse".
 
 - The management of stream URLs and the API behind it is subject to constant changes that require adjustments. Certain changes require a re-run of the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">setup</a> via the [custom service descriptor page (CustomSD)](https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD) with manual increment of the version number. While this happens automatically in the background for common music services, custom services require manual adjustments.
   
@@ -92,7 +92,7 @@ You will notice that you now have an additional music service to choose from.
 
 <img title="" src="https://raw.githubusercontent.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/main/img/release_number.jpg" alt="Release Number">
 
-##### I have a station from BBC Sounds (Community Edition) saved in my favorites that suddenly won't play anymore.
+#### I have a station from BBC Sounds (Community Edition) saved in my favorites that suddenly won't play anymore.
 
 - Test if the affected radio station is playable via the usual search and browse function.
   
@@ -100,7 +100,7 @@ You will notice that you now have an additional music service to choose from.
   
   - If via search/browse the playback was **<u>not</u>** **successful**, please report it through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>. 
 
-##### I have a station from BBC Sounds (Community Edition) set up as an alarm and recently I have been woken up only with a chime instead of music.
+#### I have a station from BBC Sounds (Community Edition) set up as an alarm and recently I have been woken up only with a chime instead of music.
 
 - Test if the affected radio station is playable via the usual search and browse function.
   
@@ -116,21 +116,21 @@ You will notice that you now have an additional music service to choose from.
 
 ## Frequently Asked Questions
 
-##### I am located in the UK. Do I get any benefits from using BBC Sounds (Community Edition)?
+#### I am located in the UK. Do I get any benefits from using BBC Sounds (Community Edition)?
 
 - The official <a href="(https://support.sonos.com/services/bbc-sounds">BBC Sounds</a> integration offers significantly more content and also transmits more information to the Sonos controller about the current program/tracks. Use your advantage and use the official BBC Sounds integration to fully utilize the offering.
 
-##### Does BBC Sounds (Community Edition) work with voice services like Amazon Alexa, Google Assistant or Sonos Voice?
+#### Does BBC Sounds (Community Edition) work with voice services like Amazon Alexa, Google Assistant or Sonos Voice?
 
 - BBC Sounds (Community Edition) has no association with Sonos, so it must be integrated through the <a href="https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD">custom service descriptor page (CustomSD)</a>. This makes the integration self-contained and does not use any cloud-based services from Sonos. As there is no partnership, features like Voice Services cannot be integrated.
   
   The development of an Amazon Skills or Google Action is not planned.
 
-##### The BBC provides MPEG DASH streams. Can these also be added to BBC Sounds (Community Edition)?
+#### The BBC provides MPEG DASH streams. Can these also be added to BBC Sounds (Community Edition)?
 
 - This option has already been explored, but it was not possible to get it running on Sonos.
 
-##### There are several radio stations missing in BBC Sounds (Community Edition). Can the missing ones be added?
+#### There are several radio stations missing in BBC Sounds (Community Edition). Can the missing ones be added?
 
 - BBC Sounds (Community Edition) covers all BBC radio stations which are intended for accessibility outside the UK.. The missing radio stations are not available outside the UK.
   
@@ -138,15 +138,15 @@ You will notice that you now have an additional music service to choose from.
   
   If you see the banner "*This content is not available in your location."* and you are outside the UK, everything is as expected. If not, please report the error through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>.
 
-##### Can you assign a service logo to the BBC Sounds (Community Edition) integration?
+#### Can you assign a service logo to the BBC Sounds (Community Edition) integration?
 
 - This option is not available for custom integrations.
 
-##### I have found a bug or there is a problem with BBC Sounds (Community Edition), who do I contact?
+#### I have found a bug or there is a problem with BBC Sounds (Community Edition), who do I contact?
 
-- If you have found an error, please report it through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>. Please **do not** contact the BBC and/or Sonos support. They will not be able to help you in any case.
+- If you have found an error, please consult the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#troubleshooting">Troubleshooting</a> section first. If the error is not listed there, report it through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new">link</a>. Please **<u>do not</u>** contact the BBC and/or Sonos support. They will not be able to help you in any case.
 
-##### How do I delete BBC Sounds (Community Edition) from my Sonos?
+#### How do I delete BBC Sounds (Community Edition) from my Sonos?
 
 - Run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation">installation</a> again with the difference that you leave <u>all</u> fields blank. If you have previously customized the SID (Step 1), you must do so before submitting the blank form.
   
