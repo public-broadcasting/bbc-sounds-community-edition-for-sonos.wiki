@@ -12,6 +12,8 @@ Besides the alternative of downloading the BBC sounds app for <a href="https://a
 
 ---
 
+## Content
+
 - [Installation](https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation)
 - [Troubleshooting](https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#troubleshooting)
 - [Frequently Asked Questions](https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#frequently-asked-questions)
