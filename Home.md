@@ -46,25 +46,28 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 &nbsp;&nbsp; 3.2 Service Name (leave blank to erase): Enter `BBC Sounds (Community Edition)`<br>
 &nbsp;&nbsp; ℹ️ You can also specify a name of your choice.
 
-&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/`
+&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/en_GB/`
 
 &nbsp;&nbsp; 3.4 Polling interval (seconds): Enter `300`
 
 &nbsp;&nbsp; 3.5 Authentication SOAP header policy: Choose `Anonymous`
 
-&nbsp;&nbsp; 3.6a Strings table (optional) - Version: Enter `1`<br>
+&nbsp;&nbsp; 3.6a Strings table (optional) - Version: Enter `2`<br>
 &nbsp;&nbsp; ⚠️ After an update, this number must be increased. (May differ from screenshot.)<br>
-&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/strings.xml`
-
-&nbsp;&nbsp; 3.7a Strings table (optional) - Version: Enter `1`<br>
-&nbsp;&nbsp; ⚠️ After an update, this number must be increased. (May differ from screenshot.)<br>
-&nbsp;&nbsp; 3.7b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/pmap.xml`
+&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/en_GB/manifest2.json`
 
 &nbsp;&nbsp; 3.8  Container Type: Choose `Music Service`
 
 &nbsp;&nbsp; 3.9  Capabilities - Search: Check the option `Search`
 
-&nbsp;&nbsp; 3.10  Capabilities - Extended Metadata: Check the option `Extended Metadata (More Menu, Info & Options)`
+&nbsp;&nbsp; 3.10  Capabilities - Playback event logging during track play: Check the option `Playback event logging during track play`
+
+&nbsp;&nbsp; 3.11  Capabilities - Account logging: Check the option `Account logging`
+
+&nbsp;&nbsp; 3.12a  Capabilities - Extended Metadata: Check the option `Extended Metadata (More Menu, Info & Options)`<br>
+&nbsp;&nbsp; 3.12b  Capabilities - Extended Metadata: Check the option `Extended Metadata for radios ("program") and streams ("stream") to support Info View. Requires Extended Metadata Capability.` 
+
+&nbsp;&nbsp; 3.13  Capabilities - Support manifest file: Check the option `Support manifest file`
 
 Press the `submit` button after you have filled in the fields.
 
@@ -88,7 +91,7 @@ You will notice that you now have an additional music service to choose from.
 
 - The management of stream URLs and the API behind it is subject to constant changes that require adjustments. Certain changes require a re-run of the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation" target="_blank">setup</a> via the <a href="https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD" target="_blank">custom service descriptor page CustomSD</a> with manual increment of the version number. While this happens automatically in the background for common music services, custom services require manual adjustments.
   
-  Please run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation" target="_blank">installation</a> again and make sure that the version in step 3.6a/3.7b matches the release number.
+  Please run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation" target="_blank">installation</a> again and make sure that the version in step 3.6a matches the release number.
 
 <img title="" src="https://raw.githubusercontent.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/main/img/release_number.jpg" alt="Release Number">
 
@@ -132,7 +135,7 @@ You will notice that you now have an additional music service to choose from.
 
 #### There are several radio stations missing in BBC Sounds (Community Edition). Can the missing ones be added?
 
-- BBC Sounds (Community Edition) covers all BBC radio stations which are intended for accessibility outside the UK.. The missing radio stations are not available outside the UK.
+- BBC Sounds (Community Edition) covers all BBC radio stations which are intended for accessibility outside the UK. The missing radio stations are not available outside the UK.
   
   To test whether there is an error, you can visit the following page and select the desired radio station: <a href="https://www.bbc.co.uk/sounds/stations" target="_blank">https://www.bbc.co.uk/sounds/stations</a>
   
