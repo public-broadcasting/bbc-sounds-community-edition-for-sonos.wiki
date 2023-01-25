@@ -56,18 +56,18 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 &nbsp;&nbsp; ⚠️ After an update, this number must be increased. (May differ from screenshot.)<br>
 &nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/en_GB/manifest2.json`
 
-&nbsp;&nbsp; 3.8  Container Type: Choose `Music Service`
+&nbsp;&nbsp; 3.7  Container Type: Choose `Music Service`
 
-&nbsp;&nbsp; 3.9  Capabilities - Search: Check the option `Search`
+&nbsp;&nbsp; 3.8  Capabilities - Search: Check the option `Search`
 
-&nbsp;&nbsp; 3.10  Capabilities - Playback event logging during track play: Check the option `Playback event logging during track play`
+&nbsp;&nbsp; 3.9  Capabilities - Playback event logging during track play: Check the option `Playback event logging during track play`
 
-&nbsp;&nbsp; 3.11  Capabilities - Account logging: Check the option `Account logging`
+&nbsp;&nbsp; 3.10  Capabilities - Account logging: Check the option `Account logging`
 
-&nbsp;&nbsp; 3.12a  Capabilities - Extended Metadata: Check the option `Extended Metadata (More Menu, Info & Options)`<br>
-&nbsp;&nbsp; 3.12b  Capabilities - Extended Metadata: Check the option `Extended Metadata for radios ("program") and streams ("stream") to support Info View. Requires Extended Metadata Capability.` 
+&nbsp;&nbsp; 3.11a  Capabilities - Extended Metadata: Check the option `Extended Metadata (More Menu, Info & Options)`<br>
+&nbsp;&nbsp; 3.11b  Capabilities - Extended Metadata: Check the option `Extended Metadata for radios ("program") and streams ("stream") to support Info View. Requires Extended Metadata Capability.` 
 
-&nbsp;&nbsp; 3.13  Capabilities - Support manifest file: Check the option `Support manifest file`
+&nbsp;&nbsp; 3.12  Capabilities - Support manifest file: Check the option `Support manifest file`
 
 Press the `submit` button after you have filled in the fields.
 
