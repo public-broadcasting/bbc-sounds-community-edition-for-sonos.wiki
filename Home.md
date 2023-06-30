@@ -52,9 +52,9 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 
 &nbsp;&nbsp; 3.5 Authentication SOAP header policy: Choose `Anonymous`
 
-&nbsp;&nbsp; 3.6a Strings table (optional) - Version: Enter `2`<br>
+&nbsp;&nbsp; 3.6a Strings table (optional) - Version: Enter `3`<br>
 &nbsp;&nbsp; ⚠️ After an update, this number must be increased. (May differ from screenshot.)<br>
-&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/en_GB/manifest2.json`
+&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/en_GB/manifest3.json`
 
 &nbsp;&nbsp; 3.7  Container Type: Choose `Music Service`
 
