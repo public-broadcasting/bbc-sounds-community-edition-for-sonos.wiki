@@ -38,7 +38,7 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 
 3.) Fill out all fields as shown below:
 
-**Tip:** For a better view download the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/blob/main/customsd_setup.html" target="_blank">HTML file</a>.
+**Tip:** For a better view download the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/blob/main/customsd_setup.html" target="_blank">HTML file</a> or visit [this](https://smapi.streamurl.link/public-broadcasting/en_GB/setup/) site.
 
 &nbsp;&nbsp; 3.1 SID: Enter `255`<br>
 &nbsp;&nbsp; ℹ️ If you already have a CustomSD, then switch to one of 240-253.<br>
@@ -89,7 +89,9 @@ You will notice that you now have an additional music service to choose from.
 
 #### When I select BBC Sounds (Community Edition) I get the error message "Unable to Browse".
 
-- The management of stream URLs and the API behind it is subject to constant changes that require adjustments. Certain changes require a re-run of the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation" target="_blank">setup</a> via the <a href="https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD" target="_blank">custom service descriptor page CustomSD</a> with manual increment of the version number. While this happens automatically in the background for common music services, custom services require manual adjustments.
+- Make sure that the [status page](https://status.streamurl.link/public-broadcasting/) has no maintenance work or outages listed.
+
+- The management of stream URLs and the API behind it is subject to constant changes that require adjustments. Certain changes require a re-run of the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation" target="_blank">setup</a> via the <a href="https://docs.sonos.com/docs/test-your-service#test-your-service-on-sonos-with-customsd" target="_blank">custom service descriptor page CustomSD</a> with manual increment of the version number. While this happens automatically in the background for common music services, custom services require manual adjustments.
   
   Please run the <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/wiki#installation" target="_blank">installation</a> again and make sure that the version in step 3.6a matches the release number.
 
@@ -115,6 +117,10 @@ You will notice that you now have an additional music service to choose from.
   
   - If via search/browse the playback was **<u>not</u>** **successful**, please report it through this <a href="https://github.com/public-broadcasting/bbc-sounds-community-edition-for-sonos/issues/new" target="_blank">link</a>.
 
+#### I am not able to add the service to my Sonos S1 system.
+
+- Unfortunately, the service cannot be added to the Sonos S1 system at this time. Upon investigation, it has been determined that the current server operating systems and libraries do not meet the outdated [requirements of the Sonos S1 firmware/app](https://docs.sonos.com/docs/security) by default. Efforts are ongoing to find a solution; however, the current outlook is not promising due to prioritizing stability and security concerns.
+
 ---
 
 ## Frequently Asked Questions
@@ -125,7 +131,7 @@ You will notice that you now have an additional music service to choose from.
 
 #### Does BBC Sounds (Community Edition) work with voice services like Amazon Alexa, Google Assistant or Sonos Voice?
 
-- BBC Sounds (Community Edition) has no association with Sonos, so it must be integrated through the <a href="https://developer.sonos.com/build/content-service-get-started/test-your-content-service/#Test-your-service-on-Sonos-with-Custom-SD" target="_blank">custom service descriptor page (CustomSD)</a>. This makes the integration self-contained and does not use any cloud-based services from Sonos. As there is no partnership, features like Voice Services cannot be integrated.
+- BBC Sounds (Community Edition) has no association with Sonos, so it must be integrated through the <a href="https://docs.sonos.com/docs/test-your-service#test-your-service-on-sonos-with-customsd" target="_blank">custom service descriptor page (CustomSD)</a>. This makes the integration self-contained and does not use any cloud-based services from Sonos. As there is no partnership, features like Voice Services cannot be integrated.
   
   The development of an Amazon Skills or Google Action is not planned.
 
